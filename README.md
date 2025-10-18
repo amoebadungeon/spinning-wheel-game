@@ -231,8 +231,16 @@ For questions or issues:
 
 ## 📄 License
 
-© 2025 Star Media Group Berhad. All rights reserved.
+© 2025 Mustaqeem Sopee. All rights reserved.
+
+This project is for personal and educational use only. Commercial use is strictly prohibited without explicit permission from the author.
+
+**Terms:**
+- ✅ Personal use allowed
+- ✅ Educational purposes allowed
+- ✅ Modification for personal learning allowed
+- ❌ Commercial use prohibited
+- ❌ Redistribution for profit prohibited
+- ❌ Sale of this software is prohibited
 
 ---
-
-**Developed for Job Fair Practical Test**
