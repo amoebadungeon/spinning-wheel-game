@@ -1,0 +1,29 @@
+/* Spinning Wheel Component Styles */
+
+.wheel-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.wheel-canvas {
+  display: block;
+  border-radius: 50%;
+  transition: transform 0.1s linear;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.center-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #764ba2;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}

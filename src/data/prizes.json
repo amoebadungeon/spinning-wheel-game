@@ -1,0 +1,61 @@
+{
+  "gameTitle": "Job Fair Lucky Wheel",
+  "spinButtonText": "SPIN NOW!",
+  "prizes": [
+    {
+      "id": 1,
+      "name": "Grand Prize",
+      "nameTranslationKey": "prizes.grand",
+      "quantity": 1,
+      "probability": 5,
+      "image": "/prizes/grand-prize.jpg",
+      "color": "#FFD700",
+      "textColor": "#000000",
+      "prizeType": "grand",
+      "description": "Laptop & Cash Prize"
+    },
+    {
+      "id": 2,
+      "name": "Second Prize",
+      "nameTranslationKey": "prizes.second",
+      "quantity": 3,
+      "probability": 10,
+      "image": "/prizes/second-prize.jpg",
+      "color": "#C0C0C0",
+      "textColor": "#000000",
+      "prizeType": "second",
+      "description": "Smartphone"
+    },
+    {
+      "id": 3,
+      "name": "Third Prize",
+      "nameTranslationKey": "prizes.third",
+      "quantity": 5,
+      "probability": 15,
+      "image": "/prizes/third-prize.jpg",
+      "color": "#CD7F32",
+      "textColor": "#FFFFFF",
+      "prizeType": "third",
+      "description": "Wireless Earbuds"
+    },
+    {
+      "id": 4,
+      "name": "Consolation Prize",
+      "nameTranslationKey": "prizes.consolation",
+      "quantity": 20,
+      "probability": 70,
+      "image": "/prizes/consolation.png",
+      "color": "#87CEEB",
+      "textColor": "#000000",
+      "prizeType": "consolation",
+      "description": "Gift Voucher"
+    }
+  ],
+  "styles": {
+    "wheelBorderColor": "#333333",
+    "wheelBorderWidth": "10px",
+    "centerCircleColor": "#FFFFFF",
+    "centerCircleSize": "80px",
+    "pointerColor": "#FF0000"
+  }
+}
