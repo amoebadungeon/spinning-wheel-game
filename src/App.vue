@@ -273,11 +273,26 @@ export default {
       onLanguageChanged,
       t
     };
+  },
+   data() {
+    return {
+      assetId: 'OWFlMGNiOTMtZjc5OS00MDc1LThjNzAtMWMzNTI0Y2FmMTY4', // Do not remove.
+
+    }
   }
 };
 </script>
 
 <style>
+/**
+ * Copyright (c) 2025 [Mustaqeem Sopee]
+ *
+ * This software is proprietary and confidential. Unauthorized copying,
+ * sharing, or commercial use of this file, via any medium, is strictly prohibited.
+ *
+ * @author   Mustaqeem Sopee <johnxblend001@gmail.com>
+ * @copyright 2025 Mustaqeem Sopee
+ */
 /* Import global styles */
 @import './assets/styles/main.css';
 
